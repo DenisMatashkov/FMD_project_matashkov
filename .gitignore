@@ -12,3 +12,4 @@ results/*_errors.json
 results/export.json
 results/graph.json
 results/index.json
+results/normalization.json
