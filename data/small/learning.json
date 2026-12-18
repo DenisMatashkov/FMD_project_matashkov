@@ -1,0 +1,126 @@
+{
+  "students": [
+    {
+      "learnerCode": "S001",
+      "displayName": "Анна Лебедева",
+      "cohort": "ГР-01",
+      "contact": "student001@example.invalid"
+    },
+    {
+      "learnerCode": "S002",
+      "displayName": "Борис Соколов",
+      "cohort": "ГР-01",
+      "contact": "student002@example.invalid"
+    },
+    {
+      "learnerCode": "S003",
+      "displayName": "Вера Миронова",
+      "cohort": "ГР-01",
+      "contact": null
+    },
+    {
+      "learnerCode": "S004",
+      "displayName": "Олег Новиков",
+      "cohort": "ГР-01",
+      "contact": "student004@example.invalid"
+    },
+    {
+      "learnerCode": "S005",
+      "displayName": "Елена Морозова",
+      "cohort": "ГР-01",
+      "contact": "student005@example.invalid"
+    }
+  ],
+  "prerequisites": [
+    {
+      "module": "C02",
+      "requiresModule": "C01",
+      "minMark": 3
+    },
+    {
+      "module": "C03",
+      "requiresModule": "C01",
+      "minMark": 3
+    },
+    {
+      "module": "C04",
+      "requiresModule": "C02",
+      "minMark": 4
+    },
+    {
+      "module": "C04",
+      "requiresModule": "C03",
+      "minMark": 3
+    }
+  ],
+  "enrollments": [
+    {
+      "recordCode": "E001",
+      "learner": "S001",
+      "flow": "P01",
+      "registeredOn": "2026-01-01"
+    },
+    {
+      "recordCode": "E002",
+      "learner": "S002",
+      "flow": "P01",
+      "registeredOn": "2026-01-02"
+    },
+    {
+      "recordCode": "E003",
+      "learner": "S003",
+      "flow": "P01",
+      "registeredOn": "2026-01-03"
+    },
+    {
+      "recordCode": "E004",
+      "learner": "S001",
+      "flow": "P02",
+      "registeredOn": "2026-01-22"
+    },
+    {
+      "recordCode": "E005",
+      "learner": "S002",
+      "flow": "P02",
+      "registeredOn": "2026-01-23"
+    },
+    {
+      "recordCode": "E006",
+      "learner": "S001",
+      "flow": "P03",
+      "registeredOn": "2026-01-22"
+    }
+  ],
+  "results": [
+    {
+      "record": "E001",
+      "mark": 5,
+      "assessedOn": "2026-01-20"
+    },
+    {
+      "record": "E002",
+      "mark": 3,
+      "assessedOn": "2026-01-20"
+    },
+    {
+      "record": "E003",
+      "mark": 2,
+      "assessedOn": "2026-01-20"
+    },
+    {
+      "record": "E004",
+      "mark": 4,
+      "assessedOn": "2026-02-20"
+    },
+    {
+      "record": "E005",
+      "mark": 3,
+      "assessedOn": "2026-02-20"
+    },
+    {
+      "record": "E006",
+      "mark": 5,
+      "assessedOn": "2026-02-20"
+    }
+  ]
+}

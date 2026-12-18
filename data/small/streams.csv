@@ -1,0 +1,6 @@
+﻿flow_code,module_code,caption,academic_hours,subject_area,lecturer_code,lecturer_name,date_start,date_end,max_students
+P01,C01,Основы Python,36,programming,T01,Сергей Волков,2026-01-10,2026-01-20,3
+P02,C02,Объектно-ориентированное программирование,54,programming,T02,Ирина Белова,2026-02-10,2026-02-20,2
+P03,C03,Базы данных и SQL,48,databases,T03,Игорь Смирнов,2026-02-10,2026-02-20,3
+P04,C04,Backend-разработка,72,programming,T01,Сергей Волков,2026-03-10,2026-03-20,2
+P05,C05,Компьютерные сети,36,networks,T04,Мария Кузнецова,2026-03-10,2026-03-20,2
