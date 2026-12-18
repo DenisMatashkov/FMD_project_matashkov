@@ -1,0 +1,14 @@
+[
+  {
+    "failure": "after_change",
+    "error": "Искусственная ошибка: after_change",
+    "snapshot_equal": true,
+    "transaction_closed": true
+  },
+  {
+    "failure": "after_log",
+    "error": "Искусственная ошибка: after_log",
+    "snapshot_equal": true,
+    "transaction_closed": true
+  }
+]

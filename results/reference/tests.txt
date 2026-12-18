@@ -1,0 +1,28 @@
+test_index_comparison (test_project.MainDataTests.test_index_comparison) ... ok
+test_main_import_and_repeat (test_project.MainDataTests.test_main_import_and_repeat) ... ok
+test_check_values (test_project.SmallDataTests.test_check_values) ... ok
+test_cycle_and_unreachable (test_project.SmallDataTests.test_cycle_and_unreachable) ... ok
+test_duplicate_late_and_bad_result (test_project.SmallDataTests.test_duplicate_late_and_bad_result) ... ok
+test_duplicate_primary_key (test_project.SmallDataTests.test_duplicate_primary_key) ... ok
+test_duplicate_student_stream (test_project.SmallDataTests.test_duplicate_student_stream) ... ok
+test_empty_and_aggregates (test_project.SmallDataTests.test_empty_and_aggregates) ... ok
+test_export_and_read (test_project.SmallDataTests.test_export_and_read) ... ok
+test_foreign_key (test_project.SmallDataTests.test_foreign_key) ... ok
+test_full_stream_rejected (test_project.SmallDataTests.test_full_stream_rejected) ... ok
+test_graph_and_inference (test_project.SmallDataTests.test_graph_and_inference) ... ok
+test_missing_prerequisite_rejected (test_project.SmallDataTests.test_missing_prerequisite_rejected) ... ok
+test_normalization (test_project.SmallDataTests.test_normalization) ... ok
+test_other_selects_and_parameters (test_project.SmallDataTests.test_other_selects_and_parameters) ... ok
+test_q01_exact (test_project.SmallDataTests.test_q01_exact) ... ok
+test_q05_exact_left_join (test_project.SmallDataTests.test_q05_exact_left_join) ... ok
+test_q10_exact_and_date (test_project.SmallDataTests.test_q10_exact_and_date) ... ok
+test_repeat_import (test_project.SmallDataTests.test_repeat_import) ... ok
+test_rollback_enrollment_both_stages (test_project.SmallDataTests.test_rollback_enrollment_both_stages) ... ok
+test_rollback_result_both_stages (test_project.SmallDataTests.test_rollback_result_both_stages) ... ok
+test_schema_and_initial_data (test_project.SmallDataTests.test_schema_and_initial_data) ... ok
+test_successful_enrollment_and_result (test_project.SmallDataTests.test_successful_enrollment_and_result) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.198s
+
+OK

@@ -1,0 +1,118 @@
+{
+  "relation": [
+    "E",
+    "S",
+    "N",
+    "P",
+    "C",
+    "T",
+    "I",
+    "U",
+    "D"
+  ],
+  "dependencies": [
+    {
+      "left": [
+        "E"
+      ],
+      "right": [
+        "D",
+        "P",
+        "S"
+      ]
+    },
+    {
+      "left": [
+        "P",
+        "S"
+      ],
+      "right": [
+        "E"
+      ]
+    },
+    {
+      "left": [
+        "S"
+      ],
+      "right": [
+        "N"
+      ]
+    },
+    {
+      "left": [
+        "P"
+      ],
+      "right": [
+        "C",
+        "I"
+      ]
+    },
+    {
+      "left": [
+        "C"
+      ],
+      "right": [
+        "T"
+      ]
+    },
+    {
+      "left": [
+        "I"
+      ],
+      "right": [
+        "U"
+      ]
+    }
+  ],
+  "closures": {
+    "E": [
+      "C",
+      "D",
+      "E",
+      "I",
+      "N",
+      "P",
+      "S",
+      "T",
+      "U"
+    ],
+    "P": [
+      "C",
+      "I",
+      "P",
+      "T",
+      "U"
+    ],
+    "SP": [
+      "C",
+      "D",
+      "E",
+      "I",
+      "N",
+      "P",
+      "S",
+      "T",
+      "U"
+    ]
+  },
+  "candidate_keys": [
+    "E",
+    "SP"
+  ],
+  "decomposition": [
+    "SN",
+    "CT",
+    "IU",
+    "PCI",
+    "ESPD"
+  ],
+  "shared_keys": [
+    "S",
+    "C",
+    "I",
+    "P"
+  ],
+  "original_rows": 6,
+  "restored_rows": 6,
+  "equal_multisets": true
+}

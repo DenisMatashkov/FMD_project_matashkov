@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "students": 5,
+    "teachers": 4,
+    "courses": 5,
+    "streams": 5,
+    "prerequisites": 4,
+    "enrollments": 6,
+    "results": 6,
+    "enrollment_log": 12
+  },
+  "total": 47,
+  "inserted": 0,
+  "unchanged": 26,
+  "rejected": 0,
+  "snapshots_equal": true
+}

@@ -1,0 +1,62 @@
+{
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "rows_in_enrollments": 20000,
+  "query": "Q01",
+  "parameters": {
+    "from_date": "2025-03-15",
+    "to_date": "2025-03-15"
+  },
+  "index": "ix_enrollments_date(enrolled_on, enrollment_id, student_id, stream_id)",
+  "without_index": {
+    "plan": [
+      [
+        3,
+        0,
+        0,
+        "SCAN enrollments"
+      ],
+      [
+        15,
+        0,
+        0,
+        "USE TEMP B-TREE FOR ORDER BY"
+      ]
+    ],
+    "times_ms": [
+      1.114987,
+      1.379014,
+      1.109704,
+      1.462808,
+      1.620311,
+      1.05305,
+      1.266004
+    ],
+    "median_ms": 1.266004,
+    "result_count": 28
+  },
+  "with_index": {
+    "plan": [
+      [
+        3,
+        0,
+        0,
+        "SEARCH enrollments USING COVERING INDEX ix_enrollments_date (enrolled_on>? AND enrolled_on<?)"
+      ]
+    ],
+    "times_ms": [
+      0.024676,
+      0.028127,
+      0.025271,
+      0.024693,
+      0.024475,
+      0.02431,
+      0.024474
+    ],
+    "median_ms": 0.024676,
+    "result_count": 28
+  },
+  "identical_results": true,
+  "matched_rows": 28,
+  "speedup": 51.30507375587615
+}

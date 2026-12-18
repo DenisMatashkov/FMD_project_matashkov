@@ -1,0 +1,83 @@
+{
+  "inserted": 182,
+  "unchanged": 2,
+  "rejected": 6,
+  "errors": [
+    {
+      "source": "streams.csv",
+      "section": "streams",
+      "position": 15,
+      "record": {
+        "flow_code": "P01",
+        "module_code": "C01",
+        "caption": "Основы Python",
+        "academic_hours": "36",
+        "subject_area": "programming",
+        "lecturer_code": "T999",
+        "lecturer_name": "Ошибочная строка",
+        "date_start": "2026-01-10",
+        "date_end": "2026-01-20",
+        "max_students": "99"
+      },
+      "reason": "Конфликт значений ключа в streams"
+    },
+    {
+      "source": "learning.json",
+      "section": "students",
+      "position": 42,
+      "record": {
+        "learnerCode": "S001",
+        "displayName": "Противоречие",
+        "cohort": "ГР-01",
+        "contact": "student001@example.invalid"
+      },
+      "reason": "Конфликт значений ключа в students"
+    },
+    {
+      "source": "learning.json",
+      "section": "students",
+      "position": 43,
+      "record": {
+        "learnerCode": "S999",
+        "displayName": "  ",
+        "cohort": "ГР-99",
+        "contact": null
+      },
+      "reason": "displayName: ожидается непустая строка"
+    },
+    {
+      "source": "learning.json",
+      "section": "prerequisites",
+      "position": 11,
+      "record": {
+        "module": "C01",
+        "requiresModule": "C08",
+        "minMark": 3
+      },
+      "reason": "Циклическая зависимость курсов"
+    },
+    {
+      "source": "learning.json",
+      "section": "enrollments",
+      "position": 76,
+      "record": {
+        "recordCode": "EX01",
+        "learner": "S999",
+        "flow": "P05",
+        "registeredOn": "2026-02-01"
+      },
+      "reason": "Студент не найден"
+    },
+    {
+      "source": "learning.json",
+      "section": "results",
+      "position": 46,
+      "record": {
+        "record": "E073",
+        "mark": 6,
+        "assessedOn": "2026-04-20"
+      },
+      "reason": "mark: целое число от 2 до 5"
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "tables": {
+    "students": [
+      {
+        "student_id": "S001",
+        "full_name": "Анна Лебедева",
+        "group_code": "ГР-01",
+        "email": "student001@example.invalid"
+      },
+      {
+        "student_id": "S002",
+        "full_name": "Борис Соколов",
+        "group_code": "ГР-01",
+        "email": "student002@example.invalid"
+      },
+      {
+        "student_id": "S003",
+        "full_name": "Вера Миронова",
+        "group_code": "ГР-01",
+        "email": null
+      },
+      {
+        "student_id": "S004",
+        "full_name": "Олег Новиков",
+        "group_code": "ГР-01",
+        "email": "student004@example.invalid"
+      },
+      {
+        "student_id": "S005",
+        "full_name": "Елена Морозова",
+        "group_code": "ГР-01",
+        "email": "student005@example.invalid"
+      }
+    ],
+    "teachers": [
+      {
+        "teacher_id": "T01",
+        "full_name": "Сергей Волков"
+      },
+      {
+        "teacher_id": "T02",
+        "full_name": "Ирина Белова"
+      },
+      {
+        "teacher_id": "T03",
+        "full_name": "Игорь Смирнов"
+      },
+      {
+        "teacher_id": "T04",
+        "full_name": "Мария Кузнецова"
+      }
+    ],
+    "courses": [
+      {
+        "course_id": "C01",
+        "title": "Основы Python",
+        "hours": 36,
+        "discipline": "programming"
+      },
+      {
+        "course_id": "C02",
+        "title": "Объектно-ориентированное программирование",
+        "hours": 54,
+        "discipline": "programming"
+      },
+      {
+        "course_id": "C03",
+        "title": "Базы данных и SQL",
+        "hours": 48,
+        "discipline": "databases"
+      },
+      {
+        "course_id": "C04",
+        "title": "Backend-разработка",
+        "hours": 72,
+        "discipline": "programming"
+      },
+      {
+        "course_id": "C05",
+        "title": "Компьютерные сети",
+        "hours": 36,
+        "discipline": "networks"
+      }
+    ],
+    "streams": [
+      {
+        "stream_id": "P01",
+        "course_id": "C01",
+        "teacher_id": "T01",
+        "starts_on": "2026-01-10",
+        "ends_on": "2026-01-20",
+        "capacity": 3
+      },
+      {
+        "stream_id": "P02",
+        "course_id": "C02",
+        "teacher_id": "T02",
+        "starts_on": "2026-02-10",
+        "ends_on": "2026-02-20",
+        "capacity": 2
+      },
+      {
+        "stream_id": "P03",
+        "course_id": "C03",
+        "teacher_id": "T03",
+        "starts_on": "2026-02-10",
+        "ends_on": "2026-02-20",
+        "capacity": 3
+      },
+      {
+        "stream_id": "P04",
+        "course_id": "C04",
+        "teacher_id": "T01",
+        "starts_on": "2026-03-10",
+        "ends_on": "2026-03-20",
+        "capacity": 2
+      },
+      {
+        "stream_id": "P05",
+        "course_id": "C05",
+        "teacher_id": "T04",
+        "starts_on": "2026-03-10",
+        "ends_on": "2026-03-20",
+        "capacity": 2
+      }
+    ],
+    "prerequisites": [
+      {
+        "course_id": "C02",
+        "required_course_id": "C01",
+        "min_grade": 3
+      },
+      {
+        "course_id": "C03",
+        "required_course_id": "C01",
+        "min_grade": 3
+      },
+      {
+        "course_id": "C04",
+        "required_course_id": "C02",
+        "min_grade": 4
+      },
+      {
+        "course_id": "C04",
+        "required_course_id": "C03",
+        "min_grade": 3
+      }
+    ],
+    "enrollments": [
+      {
+        "enrollment_id": "E001",
+        "student_id": "S001",
+        "stream_id": "P01",
+        "enrolled_on": "2026-01-01"
+      },
+      {
+        "enrollment_id": "E002",
+        "student_id": "S002",
+        "stream_id": "P01",
+        "enrolled_on": "2026-01-02"
+      },
+      {
+        "enrollment_id": "E003",
+        "student_id": "S003",
+        "stream_id": "P01",
+        "enrolled_on": "2026-01-03"
+      },
+      {
+        "enrollment_id": "E004",
+        "student_id": "S001",
+        "stream_id": "P02",
+        "enrolled_on": "2026-01-22"
+      },
+      {
+        "enrollment_id": "E005",
+        "student_id": "S002",
+        "stream_id": "P02",
+        "enrolled_on": "2026-01-23"
+      },
+      {
+        "enrollment_id": "E006",
+        "student_id": "S001",
+        "stream_id": "P03",
+        "enrolled_on": "2026-01-22"
+      }
+    ],
+    "results": [
+      {
+        "enrollment_id": "E001",
+        "grade": 5,
+        "graded_on": "2026-01-20"
+      },
+      {
+        "enrollment_id": "E002",
+        "grade": 3,
+        "graded_on": "2026-01-20"
+      },
+      {
+        "enrollment_id": "E003",
+        "grade": 2,
+        "graded_on": "2026-01-20"
+      },
+      {
+        "enrollment_id": "E004",
+        "grade": 4,
+        "graded_on": "2026-02-20"
+      },
+      {
+        "enrollment_id": "E005",
+        "grade": 3,
+        "graded_on": "2026-02-20"
+      },
+      {
+        "enrollment_id": "E006",
+        "grade": 5,
+        "graded_on": "2026-02-20"
+      }
+    ],
+    "enrollment_log": [
+      {
+        "enrollment_id": "E001",
+        "event_type": "ENROLLED",
+        "event_on": "2026-01-01"
+      },
+      {
+        "enrollment_id": "E001",
+        "event_type": "RESULT_RECORDED",
+        "event_on": "2026-01-20"
+      },
+      {
+        "enrollment_id": "E002",
+        "event_type": "ENROLLED",
+        "event_on": "2026-01-02"
+      },
+      {
+        "enrollment_id": "E002",
+        "event_type": "RESULT_RECORDED",
+        "event_on": "2026-01-20"
+      },
+      {
+        "enrollment_id": "E003",
+        "event_type": "ENROLLED",
+        "event_on": "2026-01-03"
+      },
+      {
+        "enrollment_id": "E003",
+        "event_type": "RESULT_RECORDED",
+        "event_on": "2026-01-20"
+      },
+      {
+        "enrollment_id": "E004",
+        "event_type": "ENROLLED",
+        "event_on": "2026-01-22"
+      },
+      {
+        "enrollment_id": "E004",
+        "event_type": "RESULT_RECORDED",
+        "event_on": "2026-02-20"
+      },
+      {
+        "enrollment_id": "E005",
+        "event_type": "ENROLLED",
+        "event_on": "2026-01-23"
+      },
+      {
+        "enrollment_id": "E005",
+        "event_type": "RESULT_RECORDED",
+        "event_on": "2026-02-20"
+      },
+      {
+        "enrollment_id": "E006",
+        "event_type": "ENROLLED",
+        "event_on": "2026-01-22"
+      },
+      {
+        "enrollment_id": "E006",
+        "event_type": "RESULT_RECORDED",
+        "event_on": "2026-02-20"
+      }
+    ]
+  }
+}
