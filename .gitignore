@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.DS_Store
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+results/*_errors.json
+results/export.json
+results/graph.json
+results/index.json
